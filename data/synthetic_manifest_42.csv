@@ -1,0 +1,17 @@
+method,seed,position,arm,schedule
+p03-v1-python-random-shuffle-1,42,1,R,8
+p03-v1-python-random-shuffle-1,42,2,E,2
+p03-v1-python-random-shuffle-1,42,3,R,6
+p03-v1-python-random-shuffle-1,42,4,R,7
+p03-v1-python-random-shuffle-1,42,5,E,7
+p03-v1-python-random-shuffle-1,42,6,E,3
+p03-v1-python-random-shuffle-1,42,7,E,5
+p03-v1-python-random-shuffle-1,42,8,E,1
+p03-v1-python-random-shuffle-1,42,9,R,2
+p03-v1-python-random-shuffle-1,42,10,R,3
+p03-v1-python-random-shuffle-1,42,11,E,6
+p03-v1-python-random-shuffle-1,42,12,E,8
+p03-v1-python-random-shuffle-1,42,13,R,5
+p03-v1-python-random-shuffle-1,42,14,E,4
+p03-v1-python-random-shuffle-1,42,15,R,1
+p03-v1-python-random-shuffle-1,42,16,R,4
