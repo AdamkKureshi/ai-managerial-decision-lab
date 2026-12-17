@@ -81,3 +81,7 @@ Future work could pilot the cases, add an unaided reconsideration group and asse
 ## Contributions and AI assistance
 
 The portfolio owner selected the research direction, approved the experimental design and measurement choices, and reviewed the staged development through integrated verification. AI assistance supported the literature synthesis, fictional scenarios, implementation, simulation assumptions, tests, browser walkthroughs and documentation. The [contribution record](docs/contributions.md) distinguishes these activities from independent human validation.
+
+## Licence
+
+[MIT Licence](LICENSE) · Copyright (c) 2026 Adam Kureshi
